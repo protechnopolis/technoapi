@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechnoAPI Docs</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.2.0/flowbite.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .flip-card {
+            perspective: 1000px;
+            cursor: pointer;
+        }
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.8s;
+            transform-style: preserve-3d;
+        }
+        .flip-card.flipped .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+        .flip-card-front, .flip-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+        }
+        .flip-card-back {
+            transform: rotateY(180deg);
+        }
+        .form-interaction {
+            pointer-events: auto;
+        }
+        .flip-card .form-interaction {
+            cursor: text;
+        }
+        .response-content {
+            max-width: 100%;
+            word-wrap: break-word;
+        }
+        .response-image {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#1a1a1a',
+                        primary: {
+                            light: '#0099ff',
+                            DEFAULT: '#0052cc',
+                            dark: '#003780'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-800 min-h-screen">
+    <nav class="bg-gradient-to-r from-primary to-primary-light p-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-3xl font-bold text-white animate-pulse">TechnoDevelopments</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="https://technodevelopments.eu" class="text-white hover:text-gray-200 transition-colors">Projects</a>
+                <a href="https://technodevelopments.eu/#services" class="text-white hover:text-gray-200 transition-colors">Services</a>
+                <a href="https://technodevelopments.eu/#contact" class="text-white hover:text-gray-200 transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="max-w-6xl mx-auto p-8">
+        <div class="text-center mb-12">
+            <h1 class="text-4xl font-bold mb-4 text-primary animate-fade-in">API Endpoints</h1>
+            <p class="text-gray-600 max-w-3xl mx-auto">
+                TechnoAPI is an innovative platform that provides a suite of high-performance and secure REST APIs. Our service enables developers to easily integrate advanced features into their applications, with clear documentation and well-structured endpoints. Explore our different APIs below and test them live.
+            </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <% for (const [key, endpoint] of Object.entries(endpoints)) { %>
+                <div class="flip-card h-[500px]">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-gray-50 rounded-xl p-6 shadow-lg">
+                            <div class="text-xl font-bold mb-4 text-primary"><%= endpoint.title %></div>
+                            <div class="text-gray-600 mb-4"><%= endpoint.description %></div>
+                            <div class="mb-2 flex items-center">
+                                <span class="text-primary font-semibold mr-2">Link:</span>
+                                <span class="text-gray-600"><%= endpoint.link %></span>
+                            </div>
+                            <div class="mb-4 flex items-center">
+                                <span class="text-primary font-semibold mr-2">Method:</span>
+                                <span class="px-2 py-1 rounded-md bg-primary text-white"><%= endpoint.method %></span>
+                            </div>
+                            <div class="bg-gray-100 rounded-lg p-4 mb-4">
+                                <span class="text-primary font-semibold">Parameters:</span>
+                                <ul class="mt-2 space-y-2">
+                                    <% endpoint.parameters.forEach(param => { %>
+                                        <li class="text-gray-600 ml-4">• <%= param %></li>
+                                    <% }); %>
+                                </ul>
+                            </div>
+                            <div class="bg-gray-100 rounded-lg p-4 cursor-pointer" onclick="openModal('<%= key %>'); event.stopPropagation();">
+                                <span class="text-primary font-semibold block mb-2">Example:</span>
+                                <code class="text-gray-600 overflow-hidden text-ellipsis"><%= endpoint.example.length > 35 ? endpoint.example.substring(0, 35) + '...' : endpoint.example %></code>
+                            </div>
+
+                            <!-- Modal -->
+                            <div id="modal-<%= key %>" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50" onclick="closeModal('<%= key %>')">
+                                <div class="bg-white p-6 rounded-xl max-w-2xl w-full mx-4" onclick="event.stopPropagation()">
+                                    <div class="flex justify-between items-center mb-4">
+                                        <h3 class="text-xl font-bold text-primary">Example</h3>
+                                        <button onclick="closeModal('<%= key %>')" class="text-gray-400 hover:text-gray-600">×</button>
+                                    </div>
+                                    <div class="bg-gray-100 p-4 rounded-lg">
+                                        <code class="text-gray-600 break-all whitespace-pre-wrap"><%= endpoint.example %></code>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <script>
+                                function openModal(key) {
+                                    document.getElementById(`modal-${key}`).classList.remove('hidden');
+                                    document.getElementById(`modal-${key}`).classList.add('flex');
+                                }
+
+                                function closeModal(key) {
+                                    document.getElementById(`modal-${key}`).classList.add('hidden');
+                                    document.getElementById(`modal-${key}`).classList.remove('flex');
+                                }
+                            </script>
+                        </div>
+                        <div class="flip-card-back bg-gray-50 rounded-xl p-6 shadow-lg">
+                            <h3 class="text-xl font-bold mb-4 text-primary">Test <%= endpoint.title %></h3>
+                            <form class="space-y-4 form-interaction" onsubmit="testEndpoint(event, 'https://<%= endpoint.link %>', '<%= endpoint.method %>')" onclick="event.stopPropagation()">
+                                <% endpoint.parameters.forEach(param => { %>
+                                    <div>
+                                        <label class="text-primary font-semibold"><%= param %></label>
+                                        <input type="text" name="<%= param %>" class="w-full mt-1 p-2 rounded bg-gray-100 border border-primary text-gray-800" onclick="event.stopPropagation()">
+                                    </div>
+                                <% }); %>
+                                <button type="submit" class="w-full bg-primary hover:bg-primary-dark text-white transition-colors py-2 rounded-lg" onclick="event.stopPropagation()">
+                                    Test Request
+                                </button>
+                            </form>
+                            <div class="mt-4">
+                                <h4 class="text-primary font-semibold mb-2">Response:</h4>
+                                <pre class="bg-gray-100 p-4 rounded-lg text-gray-600 overflow-auto max-h-40" id="response-<%= key %>"></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            <% } %>
+        </div>
+    </div>
+
+    <footer class="bg-primary-dark text-white text-center p-6 mt-12">
+        <p>© 2024 TechnoDevelopments</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.flip-card').forEach(card => {
+            card.addEventListener('click', function(e) {
+                if (!e.target.closest('.form-interaction')) {
+                    this.classList.toggle('flipped');
+                }
+            });
+        });
+
+        async function testEndpoint(event, url, method) {
+            event.preventDefault();
+            const form = event.target;
+            const formData = new FormData(form);
+            const params = Object.fromEntries(formData.entries());
+            const responseElement = form.closest('.flip-card-back').querySelector('pre');
+            
+            let finalUrl = url;
+            if (method === 'GET') {
+                const queryString = new URLSearchParams(params).toString();
+                finalUrl = `${url}${url.includes('?') ? '&' : '?'}${queryString}`;
+            }
+
+            const requestOptions = {
+                method,
+                headers: {
+                    'Content-Type': 'application/json'
+                }
+            };
+
+            if (method !== 'GET') {
+                requestOptions.body = JSON.stringify(params);
+            }
+
+            try {
+                const response = await fetch(finalUrl, requestOptions);
+                if (!response.ok) {
+                    throw new Error(`HTTP error! Status: ${response.status}`);
+                }
+
+                const contentType = response.headers.get('content-type');
+                if (contentType && contentType.includes('image')) {
+                    const blob = await response.blob();
+                    const imageUrl = URL.createObjectURL(blob);
+                    responseElement.innerHTML = `<img src="${imageUrl}" class="response-image" alt="Response Image">`;
+                } else {
+                    const data = await response.json();
+                    responseElement.innerHTML = `<div class="response-content">${JSON.stringify(data, null, 2)}</div>`;
+                }
+            } catch (error) {
+                responseElement.textContent = 'Error: ' + error.message;
+            }
+        }
+    </script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.2.0/flowbite.min.js"></script>
+</body>
+</html>

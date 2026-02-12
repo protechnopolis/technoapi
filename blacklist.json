@@ -1,0 +1,934 @@
+{
+  "blacklist": [
+  {
+    "date_added": "14/07/2024 17:11",
+    "username": "1scammeur",
+    "user_id": "1212970751813226517",
+    "reason": "Créateur d'un programme informatique destiné à automatiser un compte Discord pour envoyer de multiples messages en très peu de temps (SPAM)."
+  },
+  {
+    "date_added": "15/07/2024 16:12",
+    "username": "simply_lloyd",
+    "user_id": "971860555516231700",
+    "reason": "Envoi de pubs NSFW non désirées"
+  },
+  {
+    "date_added": "16/07/2024 17:30",
+    "username": "hirosecond2",
+    "user_id": "833943808999817226",
+    "reason": "Utilisation d'un programme informatique visant à automatiser la détérioration d'un serveur Discord. (SelfBot - Raid)"
+  },
+  {
+    "date_added": "16/07/2024 17:46",
+    "username": "eva.lmp",
+    "user_id": "861274309645697024",
+    "reason": "Partage de techniques de scam"
+  },
+  {
+    "date_added": "16/07/2024 23:37",
+    "username": "erwann_m.u.z",
+    "user_id": "1009699220372062288",
+    "reason": "raids répétés"
+  },
+  {
+    "date_added": "16/07/2024 23:48",
+    "username": "waseox.off",
+    "user_id": "985875231635824690",
+    "reason": "Menaces de dox (divulgation d'informations personnelles non consentis pouvant nuire à la réputation d'un utilisateur)."
+  },
+  {
+    "date_added": "18/07/2024 22:05",
+    "username": "skidrama_officiel",
+    "user_id": "1165640104853897278",
+    "reason": "Menace de divulgation d'informations personnelles, cyber intimidation"
+  },
+  {
+    "date_added": "18/07/2024 22:29",
+    "username": "v2cr",
+    "user_id": "952284253301903400",
+    "reason": "Collecte et diffusion de données volés (cartes de crédits, ...)"
+  },
+  {
+    "date_added": "19/07/2024 10:36",
+    "username": "kardon.lds",
+    "user_id": "1241147382759030847",
+    "reason": "Piratage, vol de données personnelles, cookies, mots de passes.."
+  },
+  {
+    "date_added": "19/07/2024 20:34",
+    "username": "skidrama",
+    "user_id": "912399648642175016",
+    "reason": "Double compte d'un utilisateur blacklist"
+  },
+  {
+    "date_added": "20/07/2024 01:29",
+    "username": "cuckoo_1",
+    "user_id": "1249355814582485023",
+    "reason": "Raid volontaire de serveur Discord"
+  },
+  {
+    "date_added": "20/07/2024 14:15",
+    "username": "565646423",
+    "user_id": "1010288577852219525",
+    "reason": "Spam mention avec publicité NSFW"
+  },
+  {
+    "date_added": "20/07/2024 14:15",
+    "username": "bravegama",
+    "user_id": "1141317816071495773",
+    "reason": "Spam mention avec publicité."
+  },
+  {
+    "date_added": "20/07/2024 20:59",
+    "username": "siriss_",
+    "user_id": "934460476312666163",
+    "reason": "Envoi de liens malveillants"
+  },
+  {
+    "date_added": "20/07/2024 21:23",
+    "username": "nazism.account",
+    "user_id": "716348018806489149",
+    "reason": "Apologie du nazisme."
+  },
+  {
+    "date_added": "20/07/2024 23:30",
+    "username": "walid_bns",
+    "user_id": "1028442493752193154",
+    "reason": "Création de template Discord via un selfbot ou un moyen contraire aux ToS Discord."
+  },
+  {
+    "date_added": "22/07/2024 00:58",
+    "username": "tonserrr",
+    "user_id": "1058375027826888765",
+    "reason": "Divulgation d'informations personnelles (DOX)"
+  },
+  {
+    "date_added": "24/07/2024 09:05",
+    "username": "lacouzdu12__",
+    "user_id": "689809797595267087",
+    "reason": "Token grab"
+  },
+  {
+    "date_added": "24/07/2024 20:54",
+    "username": "llm97529",
+    "user_id": "1250125394972119124",
+    "reason": "Token grab"
+  },
+  {
+    "date_added": "26/07/2024 12:20",
+    "username": "adam_officiel.",
+    "user_id": "1145312223502278716",
+    "reason": "Raid"
+  },
+  {
+    "date_added": "27/07/2024 16:02",
+    "username": "paulos.kerakiez",
+    "user_id": "1114630469556916254",
+    "reason": "Exploitation volontaire de faille ayant pour conséquence le bannissement d'un serveur Discord de +400 personnes"
+  },
+  {
+    "date_added": "28/07/2024 16:21",
+    "username": "ywlvv",
+    "user_id": "273171882893639680",
+    "reason": "Création / utilisation d'un faux programme informatique visant à dérober vos informations de connexion Discord (Token grab)"
+  },
+  {
+    "date_added": "04/08/2024 10:13",
+    "username": "loco_734",
+    "user_id": "1234773345250181131",
+    "reason": "Cyber attaques, détournement d'adresses IP"
+  },
+  {
+    "date_added": "05/08/2024 23:06",
+    "username": ".sukoyo_",
+    "user_id": "1262393948656238636",
+    "reason": "Cyber-harcèlement"
+  },
+  {
+    "date_added": "07/08/2024 05:35",
+    "username": "xynon699",
+    "user_id": "1254424257543540839",
+    "reason": "a ajouté un bot sur un serveur afin de le raid."
+  },
+  {
+    "date_added": "09/08/2024 00:30",
+    "username": "ethan_ytb",
+    "user_id": "661520575990071326",
+    "reason": "Cyber intimidation"
+  },
+  {
+    "date_added": "09/08/2024 00:31",
+    "username": "noahle1712",
+    "user_id": "1248912862915854347",
+    "reason": "Demande de nudes à une mineure"
+  },
+  {
+    "date_added": "18/08/2024 17:47",
+    "username": "mdtlpn",
+    "user_id": "1253701347644280908",
+    "reason": "Obtention détournée d'informations personnelles (Adresse IP), tentative (ratée) d'attaques DDoS, envois de messages déplacés."
+  },
+  {
+    "date_added": "20/08/2024 09:50",
+    "username": "xander_n5",
+    "user_id": "1222588941237227722",
+    "reason": "Tentative de Raid, incitation à la haine"
+  },
+  {
+    "date_added": "20/08/2024 19:05",
+    "username": "perroquew",
+    "user_id": "1234889949912891466",
+    "reason": "Vente de Selfbot et d'autres bots à des fins destructrices (Raid Serveur) et vente d'informations personnelles."
+  },
+  {
+    "date_added": "21/08/2024 11:35",
+    "username": "bonkev_72",
+    "user_id": "485436137599664128",
+    "reason": "Envoi de photo de ses parties intimes à des filles sans consentement + harcèlement"
+  },
+  {
+    "date_added": "23/08/2024 20:15",
+    "username": "masterdude0",
+    "user_id": "1267783796669812736",
+    "reason": "Cyber intimidation"
+  },
+  {
+    "date_added": "30/08/2024 14:17",
+    "username": "sky_kz",
+    "user_id": "1031935232141688842",
+    "reason": "Cyber harcèlement, menaces répétées pouvant nuire à la santé de l'utilisateur."
+  },
+  {
+    "date_added": "30/08/2024 15:00",
+    "username": "8uhq",
+    "user_id": "1214598496686972929",
+    "reason": "Vente d'outils malveillants et d'informations personnelles."
+  },
+  {
+    "date_added": "31/08/2024 10:29",
+    "username": "serpentologue",
+    "user_id": "1274426704453963796",
+    "reason": "Vente d'informations personnelles, de techniques de récupération d'informations personnelles et d'arnaques."
+  },
+  {
+    "date_added": "31/08/2024 20:40",
+    "username": "sycloud__",
+    "user_id": "1250891109530603525",
+    "reason": "Vente d'informations personnelles de techniques d'arnaques sur différentes plateformes, création de fausses factures et des outils permettant de faire une recherche dans une base de données."
+  },
+    {
+      "username": "tandos_officiel",
+      "id": "783411157095940136",
+      "reason": "Participation volontaire à un groupe qui vise à diffuser des informations privées.",
+      "date_added": "2024-03-23 11:07"
+    },
+    {
+      "username": "viskay",
+      "id": "947212671525220362",
+      "reason": "Tentative de raid.",
+      "date_added": "2024-03-24 00:52"
+    },
+    {
+      "username": "gametester11",
+      "id": "953006336730333235",
+      "reason": "Tentative de raid (spam everyone).",
+      "date_added": "2024-03-24 21:16"
+    },
+    {
+      "username": "zen099537",
+      "id": "1221076881613258884",
+      "reason": "Spam des demandes d'amis avec un profil inapproprié (Entrejambe masculine & pseudo...).",
+      "date_added": "2024-03-27 21:44"
+    },
+    {
+      "username": "majusia0148",
+      "id": "1168205715752632414",
+      "reason": "Tentative de spam pub avec ping.",
+      "date_added": "2024-03-29 14:30"
+    },
+    {
+      "username": "ramuditha",
+      "id": "984268478032793600",
+      "reason": "Tentative de spam pub avec ping.",
+      "date_added": "2024-03-31 00:40"
+    },
+    {
+      "username": "zwqh",
+      "id": "396392720555311116",
+      "reason": "Création de faux bot captcha pour voler des comptes via une fausse page de login.",
+      "date_added": "2024-03-31 00:40"
+    },
+    {
+      "username": "69lahessssss",
+      "id": "1196170890300375185",
+      "reason": "Arrive sur un serveur et spam ping sans raison apparente.",
+      "date_added": "2024-03-31 23:13"
+    },
+    {
+      "username": "zam02903",
+      "id": "1053594162924109825",
+      "reason": "Scam nitro.",
+      "date_added": "2024-04-02 22:00"
+    },
+    {
+      "username": "mxlo7007",
+      "id": "1212041778207793224",
+      "reason": "Pub un serveur NSFW sans l'accord d'un STAFF ou d'un haut gradé.",
+      "date_added": "2024-04-02 22:00"
+    },
+    {
+      "username": "luharrr2460",
+      "id": "976150131302871120",
+      "reason": "Tentative de ping everyone en pubant un serv NSFW sans l'accord d'un admin.",
+      "date_added": "2024-04-03 19:57"
+    },
+    {
+      "username": "ShieldX",
+      "id": "1220258114188869653",
+      "reason": "Bot de raid.",
+      "date_added": "2024-04-05 16:03"
+    },
+    {
+      "username": "bagheeradz",
+      "id": "1222582246582652999",
+      "reason": "Force pour racheter Clarty (oui vraiment -.-).",
+      "date_added": "2024-04-07 00:39"
+    },
+    {
+      "username": "zwkoo",
+      "id": "1214648953899851889",
+      "reason": "Spam ping.",
+      "date_added": "2024-04-08 16:44"
+    },
+    {
+      "username": "bn8_adem_zz1",
+      "id": "1195856349452574781",
+      "reason": "Spam ping.",
+      "date_added": "2024-04-08 16:44"
+    },
+    {
+      "username": "walkerstmfreemint3791",
+      "id": "973002347624165386",
+      "reason": "Spam pub serveur NSFW.",
+      "date_added": "2024-04-08 19:10"
+    },
+    {
+      "username": "loud_raider_75743",
+      "id": "975387445602422886",
+      "reason": "Pub serveur NSFW avec tentative de everyone.",
+      "date_added": "2024-04-08 20:34"
+    },
+    {
+      "username": "wtf_wtf0",
+      "id": "922959721323966514",
+      "reason": "Scam nitro.",
+      "date_added": "2024-04-12 22:25"
+    },
+    {
+      "username": "tokyru",
+      "id": "1188788946973507607",
+      "reason": "Raid avec mention everyone.",
+      "date_added": "2024-04-12 22:25"
+    },
+    {
+      "username": "announcement076436_91945",
+      "id": "1231877187943010325",
+      "reason": "Raid",
+      "date_added": "2024-07-02 17:41"
+    },
+    {
+      "username": "announcement076436_91945",
+      "id": "1231877187943010325",
+      "reason": "Diffusion massive de publicité frauduleuse dans tous les salons, mettant en danger la sécurité des membres. Cette violation grave des règles constitue un raid, nuisible à l'intégrité de notre communauté.",
+      "date_added": "2024-07-02 17:41"
+    },
+    {
+      "username": "lucas_cyber",
+      "id": "1095764345763410140",
+      "reason": "Raid, intimidation, harcèlement. Ces agissements n'ont pas leur place sur Discord.",
+      "date_added": "2024-07-02 20:10"
+    },
+    {
+      "username": "zeno.user",
+      "id": "635808412294184971",
+      "reason": "Raid, intimidation, harcèlement. Ces agissements n'ont pas leur place sur Discord.",
+      "date_added": "2024-07-02 20:10"
+    },
+    {
+      "username": "kaouiza",
+      "id": "1188930905893507117",
+      "reason": "Raid, intimidation, harcèlement. Ces agissements n'ont pas leur place sur Discord.",
+      "date_added": "2024-07-02 21:48"
+    },
+    {
+      "username": "zfrsamy_",
+      "id": "1196060100343902228",
+      "reason": "Raid.",
+      "date_added": "2024-07-02 23:41"
+    },
+    {
+      "username": "ensahh",
+      "id": "295648549893439489",
+      "reason": "Arnaque aux invites reward, scam nitro.",
+      "date_added": "2024-07-03 14:57"
+    },
+    {
+      "username": "ouaisfrerot",
+      "id": "859788313850282024",
+      "reason": "Tentative de piratage via faux lien Roblox.",
+      "date_added": "2024-07-03 15:09"
+    },
+    {
+      "username": "nadirlafraudee",
+      "id": "1163567226352324758",
+      "reason": "Tentative de piratage via faux lien Roblox.",
+      "date_added": "2024-07-03 15:09"
+    },
+    {
+      "username": "lapolice9740",
+      "id": "1132956017601294416",
+      "reason": "Prostitution, Proposition nsfw a un mineur.",
+      "date_added": "2024-07-03 16:05"
+    },
+    {
+      "username": "ccl1ra.",
+      "id": "872243376781668482",
+      "reason": "Raid de serveur discord.",
+      "date_added": "2024-07-03 16:05"
+    },
+    {
+      "username": "wungs.",
+      "id": "860967145977151529",
+      "reason": "Raid de serveur discord.",
+      "date_added": "2024-07-03 16:05"
+    },
+    {
+      "username": "chacha50120",
+      "id": "689020879685812254",
+      "reason": "Menace de détérioration d'un serveur discord (raid).",
+      "date_added": "2024-07-03 17:20"
+    },
+    {
+      "username": "scxmmeur",
+      "id": "1228707693104201759",
+      "reason": "Diffusion d'informations personnelles.",
+      "date_added": "2024-07-03 20:03"
+    },
+    {
+      "username": "6xcr",
+      "id": "1187079629043933267",
+      "reason": "Diffusion d'informations personnelles.",
+      "date_added": "2024-07-03 20:03"
+    },
+    {
+      "username": "6xcr",
+      "id": "1187079629043933267",
+      "reason": "Diffusion d'informations personnelles.",
+      "date_added": "2024-07-03 20:18"
+    },
+    {
+      "username": "scxmmeur",
+      "id": "1228707693104201759",
+      "reason": "Diffusion d'informations personnelles.",
+      "date_added": "2024-07-03 20:18"
+    },
+    {
+      "username": "voxnhat",
+      "id": "744840314619166761",
+      "reason": "Partage de contenus / liens NSFW.",
+      "date_added": "2024-07-03 22:33"
+    },
+    {
+      "username": "coolk4012",
+      "id": "781366493811703838",
+      "reason": "Partage de contenus / liens NSFW.",
+      "date_added": "2024-07-03 22:33"
+    },
+    {
+      "username": "lgysemw",
+      "id": "1257401652911149172",
+      "reason": "Partage de contenu à caractère pédopornographique.",
+      "date_added": "2024-07-03 22:33"
+    },
+    {
+      "username": "noxtazytb",
+      "id": "1255172918112157767",
+      "reason": "Raid.",
+      "date_added": "2024-07-04 18:12"
+    },
+    {
+      "username": "nexioleplusbeau",
+      "id": "1245979929548689428",
+      "reason": "Multicompte pour contourner la blacklist.",
+      "date_added": "2024-07-05 20:16"
+    },
+    {
+      "username": "un_ancien_ta_peur",
+      "id": "1222636802645688505",
+      "reason": "Détérioration d'un Discord en postant des messages haineux (RAID).",
+      "date_added": "2024-07-09 15:59"
+    },
+    {
+      "username": "lucas971",
+      "id": "297819953279664128",
+      "reason": "Détérioration d'un serveur Discord (Avec préméditation).",
+      "date_added": "2024-07-09 15:59"
+    },
+    {
+      "username": "snake_retour",
+      "id": "1247901704762953794",
+      "reason": "Apologie du nazisme, propos ouvertement racistes dans un contexte de présentation d'une organisation criminelle.",
+      "date_added": "2024-07-11 13:05"
+    },
+    {
+      "username": "loic_kiss",
+      "id": "1206705339932868688",
+      "reason": "Envoi de multiples messages en très peu de temps (SPAM) à l'aide d'un compte automatisé (SelfBot).",
+      "date_added": "2024-07-12 12:37"
+    },
+    {
+      "username": "1scammeur",
+      "id": "1212970751813226517",
+      "reason": "Créateur d'un programme informatique destiné à automatiser un compte Discord pour envoyer de multiples messages en très peu de temps (SPAM).",
+      "date_added": "2024-07-12 12:37"
+    },
+    {
+      "username": "simply_lloyd",
+      "id": "971860555516231700",
+      "reason": "Envoi de pubs NSFW non désirées.",
+      "date_added": "2024-07-14 17:11"
+    },
+    {
+      "username": "hirosecond2",
+      "id": "833943808999817226",
+      "reason": "Utilisation d'un programme informatique visant à automatiser la détérioration d'un serveur Discord. (SelfBot - Raid).",
+      "date_added": "2024-07-15 16:12"
+    },
+    {
+      "username": "eva.lmp",
+      "id": "861274309645697024",
+      "reason": "Partage de techniques de scam.",
+      "date_added": "2024-07-16 17:30"
+    },
+    {
+      "username": "karma.734",
+      "id": "1240001920123408487",
+      "reason": "Raid.",
+      "date_added": "2024-07-16 17:30"
+    },
+    {
+      "username": "erwann_m.u.z",
+      "id": "1009699220372062288",
+      "reason": "raids répétés.",
+      "date_added": "2024-07-16 17:46"
+    },
+    {
+      "username": "waseox.off",
+      "id": "985875231635824690",
+      "reason": "Menaces de dox (divulgation d'informations personnelles non consenties pouvant nuire à la réputation d'un utilisateur).",
+      "date_added": "2024-07-16 18:06"
+    },
+    {
+      "username": "arkalum",
+      "id": "1145517595284058173",
+      "reason": "Utilisation d'un faux lien pour pirater un compte discord.",
+      "date_added": "2024-07-16 18:41"
+    },
+    {
+      "username": "tox.etox",
+      "id": "1138946411605049385",
+      "reason": "Vol de compte par lien de phishing.",
+      "date_added": "2024-07-16 18:41"
+    },
+    {
+      "username": "velovemek",
+      "id": "900284201344118794",
+      "reason": "Tentative de scam.",
+      "date_added": "2024-07-16 18:41"
+    },
+    {
+      "username": "niklasfifa",
+      "id": "1252558669731661835",
+      "reason": "Tentative de scam.",
+      "date_added": "2024-07-16 18:41"
+    },
+    {
+      "username": "bedway_07",
+      "id": "1218092546286157958",
+      "reason": "Diffusion de discours haineux dans les salons d'une communauté (Raid).",
+      "date_added": "2024-07-17 21:48"
+    },
+    {
+      "username": "tokoyami",
+      "id": "1244850998710876191",
+      "reason": "Partage de techniques de hacking.",
+      "date_added": "2024-07-18 16:45"
+    },
+    {
+      "username": "proster",
+      "id": "1066145243503267806",
+      "reason": "Spam.",
+      "date_added": "2024-07-18 16:45"
+    },
+    {
+      "username": "xarps",
+      "id": "1066145243503267806",
+      "reason": "Spam.",
+      "date_added": "2024-07-18 16:45"
+    },
+    {
+      "username": "zashok",
+      "id": "1097887021114478674",
+      "reason": "Diffusion d'images à caractère pornographique non sollicitées.",
+      "date_added": "2024-07-18 16:45"
+    },
+    {
+      "username": "snokyo",
+      "id": "943588221288501309",
+      "reason": "Tentative d'extorsion d'argent.",
+      "date_added": "2024-07-18 16:45"
+    },
+    {
+      "username": "gabriel99",
+      "id": "1217933156321515543",
+      "reason": "Doxing (Divulgation d'informations personnelles non consenties).",
+      "date_added": "2024-07-18 18:41"
+    },
+    {
+      "username": "zenitsu",
+      "id": "1226327924209737728",
+      "reason": "Raid.",
+      "date_added": "2024-07-19 14:23"
+    },
+    {
+      "username": "damien2m",
+      "id": "1203525664906162218",
+      "reason": "Multicompte pour contourner la blacklist.",
+      "date_added": "2024-07-19 14:23"
+    },
+    {
+      "username": "diablotin",
+      "id": "1222370923686406198",
+      "reason": "Scam Nitro.",
+      "date_added": "2024-07-20 12:38"
+    },
+    {
+      "username": "topdegerm",
+      "id": "1147411837972150353",
+      "reason": "Scam Nitro.",
+      "date_added": "2024-07-20 12:38"
+    },
+    {
+      "username": "nonox_ski",
+      "id": "1151116251778166815",
+      "reason": "Scam Nitro.",
+      "date_added": "2024-07-20 12:38"
+    },
+    {
+      "username": "kouza99",
+      "id": "1220187607414380635",
+      "reason": "Partage de contenu NSFW sur un serveur Discord familial.",
+      "date_added": "2024-07-21 10:35"
+    },
+    {
+      "username": "thvn",
+      "id": "1133914059277617232",
+      "reason": "Raid en communauté.",
+      "date_added": "2024-07-21 13:45"
+    },
+    {
+      "username": "lucas_hqf",
+      "id": "1004731812321220712",
+      "reason": "Partage d'un faux lien roblox pour subtiliser les informations des utilisateurs.",
+      "date_added": "2024-07-21 17:16"
+    },
+    {
+      "username": "kofvefe",
+      "id": "1265724257012119552",
+      "reason": "Spam de liens de scam.",
+      "date_added": "2024-07-22 10:33"
+    },
+    {
+      "username": "c0de_hack",
+      "id": "1205542723358883920",
+      "reason": "Partage de techniques de hacking.",
+      "date_added": "2024-07-23 12:24"
+    },
+    {
+      "username": "tenma",
+      "id": "300153867243585536",
+      "reason": "Spam.",
+      "date_added": "2024-07-23 12:24"
+    },
+    {
+      "username": "sandisland",
+      "id": "920888625817204856",
+      "reason": "Spam.",
+      "date_added": "2024-07-23 12:24"
+    },
+    {
+      "username": "kyrol1k",
+      "id": "1256335698261770398",
+      "reason": "Détérioration d'un serveur Discord (RAID).",
+      "date_added": "2024-07-24 13:46"
+    },
+    {
+      "username": "razzox",
+      "id": "1210798265700180142",
+      "reason": "Détérioration d'un serveur Discord (RAID).",
+      "date_added": "2024-07-24 13:46"
+    },
+    {
+      "username": "susano.357",
+      "id": "1190135429479415858",
+      "reason": "Propos racistes envers un utilisateur.",
+      "date_added": "2024-07-26 18:13"
+    },
+    {
+      "username": "noah.david",
+      "id": "1188368821867413673",
+      "reason": "Partage de contenu non sollicité à caractère pornographique.",
+      "date_added": "2024-07-26 18:13"
+    },
+    {
+      "username": "the_dragon",
+      "id": "1085060599144138752",
+      "reason": "Partage de contenu non sollicité à caractère pornographique.",
+      "date_added": "2024-07-26 18:13"
+    },
+    {
+      "username": "luxus.44",
+      "id": "1149001610003884053",
+      "reason": "Raid",
+      "date_added": "2024-07-26 18:13"
+    },
+    {
+      "username": "luxus.44",
+      "id": "1149001610003884053",
+      "reason": "Raid",
+      "date_added": "2024-07-26 18:20"
+    },
+    {
+      "username": "the_dragon",
+      "id": "1085060599144138752",
+      "reason": "Partage de contenu non sollicité à caractère pornographique.",
+      "date_added": "2024-07-26 18:20"
+    },
+    {
+      "username": "noah.david",
+      "id": "1188368821867413673",
+      "reason": "Partage de contenu non sollicité à caractère pornographique.",
+      "date_added": "2024-07-26 18:20"
+    },
+    {
+      "date_added": "08/11/2023 11:29",
+      "username": "charleenvrai",
+      "id": "791592427634294804",
+      "reason": "Non paiement pour service rendu avec un prix défini à l'avance. (scam)"
+    },
+    {
+      "date_added": "10/11/2023 20:24",
+      "username": "aloux_officiel",
+      "id": "515628492952436736",
+      "reason": "Multicompte, désinformation, diffusion de propos haineux et diffamatoires."
+    },
+    {
+      "date_added": "11/11/2023 11:57",
+      "username": "jxsteewan",
+      "id": "996075788707303515",
+      "reason": "Tentative de raid (pub avec ping)"
+    },
+    {
+      "date_added": "11/11/2023 20:40",
+      "username": "jecika0598",
+      "id": "1172898955122704426",
+      "reason": "Profil pornographique"
+    },
+    {
+      "date_added": "11/11/2023 22:57",
+      "username": "kirua_fn",
+      "id": "1105124350908178574",
+      "reason": "Scam nitro"
+    },
+    {
+      "date_added": "25/11/2023 13:19",
+      "username": "bboy_officiel",
+      "id": "810446201945718836",
+      "reason": "Incitation au suicide, cyber-harcèlement, menaces de mort."
+    },
+    {
+      "date_added": "25/11/2023 15:51",
+      "username": "husco1230",
+      "id": "720664228255629354",
+      "reason": "raid (spam)"
+    },
+    {
+      "date_added": "25/11/2023 16:27",
+      "username": "rayan2011651",
+      "id": "947473587827277865",
+      "reason": "Propos xénophobes répétés (à la limite du spam)"
+    },
+    {
+      "date_added": "26/11/2023 15:53",
+      "username": "protechnopolis.",
+      "id": "1116419270201577522",
+      "reason": "scam (ne paye pas un service rendu)"
+    },
+    {
+      "date_added": "26/11/2023 18:36",
+      "username": "Clarty Manager Tests",
+      "id": "1114322476214792263",
+      "reason": "TEST"
+    },
+    {
+      "date_added": "06/12/2023 18:22",
+      "username": "thrawned",
+      "id": "750315796885929986",
+      "reason": "scam"
+    },
+    {
+      "date_added": "07/12/2023 20:15",
+      "username": "idris9002",
+      "id": "1151513026550300703",
+      "reason": "raid"
+    },
+    {
+      "date_added": "08/12/2023 20:21",
+      "username": "redwan7887",
+      "id": "860598592121339944",
+      "reason": "spam de lien vers un serveur pornographique"
+    },
+    {
+      "date_added": "09/12/2023 17:25",
+      "username": "broker3903",
+      "id": "502951503112437760",
+      "reason": "Partage de fichiers malveillants"
+    },
+    {
+      "date_added": "12/12/2023 18:34",
+      "username": "henri_206",
+      "id": "507882513780441088",
+      "reason": "Serveur nude + tentative de phishing"
+    },
+    {
+      "date_added": "17/12/2023 16:28",
+      "username": "hokusai67",
+      "id": "1034006872363110470",
+      "reason": "Tentative de manipulation, multi compte."
+    },
+    {
+      "date_added": "28/12/2023 15:18",
+      "username": "nimay.1234",
+      "id": "978322861263581194",
+      "reason": "Partage de logiciels malveillants, piratage."
+    },
+    {
+      "date_added": "28/12/2023 15:49",
+      "username": ".printhello",
+      "id": "1133867400161398804",
+      "reason": "raid"
+    },
+    {
+      "date_added": "03/01/2024 12:35",
+      "username": "kinderbuenostarff",
+      "id": "1166090272619384924",
+      "reason": "Partage de liens malveillants (grab IP)"
+    },
+    {
+      "date_added": "03/01/2024 16:46",
+      "username": "recovery_officiel",
+      "id": "672178156614189106",
+      "reason": "Cyber-intimidation."
+    },
+    {
+      "date_added": "04/01/2024 01:16",
+      "username": "ensaabanneja",
+      "id": "1191426632372736092",
+      "reason": "spam + diffusion de contenus pornographiques"
+    },
+    {
+      "date_added": "04/01/2024 12:44",
+      "username": "azerty_chips",
+      "id": "1066440344574627960",
+      "reason": "raid (spam ping via webhooks)"
+    },
+    {
+      "date_added": "05/01/2024 18:19",
+      "username": "lucas385_16895",
+      "id": "1191856716984369193",
+      "reason": "Spam de liens malveillants (récupération d'informations personelles)"
+    },
+    {
+      "date_added": "07/01/2024 14:09",
+      "username": "aloux_officiel",
+      "id": "515628492952436736",
+      "reason": "Raid d'un serveur Discord"
+    },
+    {
+      "date_added": "09/01/2024 20:52",
+      "username": "i3armed2",
+      "id": "1009409755564998736",
+      "reason": "Scam, arnaque."
+    },
+    {
+      "date_added": "09/01/2024 22:44",
+      "username": "pamnup",
+      "id": "1193531191412936745",
+      "reason": "scam"
+    },
+    {
+      "date_added": "11/01/2024 19:15",
+      "username": "aloux.off",
+      "id": "1123335540394184828",
+      "reason": "Raid d'un serveur Discord + Multicompte"
+    },
+    {
+      "date_added": "12/01/2024 16:08",
+      "username": "ny6z",
+      "id": "1166048019595141154",
+      "reason": "pub non désirée d'un serveur nsfw sur un serveur publique"
+    },
+    {
+      "date_added": "13/01/2024 22:29",
+      "username": "sophia.loves.you.",
+      "id": "678635143761494041",
+      "reason": "Token grab (fausse pas d'authentification Discord, faux captcha)."
+    },
+    {
+      "date_added": "20/01/2024 22:28",
+      "username": "ito.off_",
+      "id": "1010834213844561931",
+      "reason": "Scam, arnaque."
+    },
+    {
+      "date_added": "21/01/2024 18:43",
+      "username": "oceane0059",
+      "id": "1137404340588515358",
+      "reason": "prostitution"
+    },
+    {
+      "date_added": "27/01/2024 21:35",
+      "username": "flexy.dsc",
+      "id": "1191102099124133948",
+      "reason": "Duplication de serveurs Discord, selfbot malveillant."
+    },
+    {
+      "date_added": "29/01/2024 18:39",
+      "username": "alexkrusmonkey",
+      "id": "1159893322119254067",
+      "reason": "Partage de serveur malveillant (vol de compte via fasse page de connexion Discord pour récupérer des identifiants)"
+    },
+    {
+      "date_added": "31/01/2024 22:08",
+      "username": "RaidProtect",
+      "id": "1086379633794097303",
+      "reason": "Usurpation d'identité du bot RaidProtect pour demander la permission administrateur."
+    },
+    {
+      "date_added": "01/02/2024 09:59",
+      "username": "raidboss_pro",
+      "id": "788746147573088768",
+      "reason": "Partage de fichiers malveillants + spam"
+    }
+  ]
+}

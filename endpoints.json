@@ -1,0 +1,373 @@
+{
+  "1": {
+    "link": "api.protechnopolis.fr/banner",
+    "description": "Generates a custom banner with text and a background image.",
+    "example": "https://api.protechnopolis.fr/banner?background=https%3A%2F%2Fimg.freepik.com%2Fvector-premium%2Fresumen-asthetic-hd-wallpaper-fondo-banner-diseno-multiproposito_1340-16682.jpg&text=your+text&heigth=240&width=600",
+    "title": "🎨 Custom Banner",
+    "parameters": [
+      "background",
+      "text",
+      "height",
+      "width"
+    ],
+    "method": "GET"
+  },
+  "2": {
+    "link": "api.protechnopolis.fr/boost",
+    "description": "Sends a fake Discord boost notification.",
+    "example": "https://api.protechnopolis.fr/boost?pseudo=protechnopolis&repeat=5",
+    "title": "🚀 Fake Boosts",
+    "parameters": [
+      "pseudo",
+      "repeat"
+    ],
+    "method": "GET"
+  },
+  "3": {
+    "link": "api.protechnopolis.fr/custom_msg",
+    "description": "Sends a fake Discord message.",
+    "example": "https://api.protechnopolis.fr/custom_msg?id=619838036846575617&message=i%20love%20poop",
+    "title": "💬 Fake Discord Messages",
+    "parameters": [
+      "id",
+      "message"
+    ],
+    "method": "GET"
+  },
+  "4": {
+    "link": "api.protechnopolis.fr/drake",
+    "description": "Creates a Drake-style meme with custom choices.",
+    "example": "https://api.protechnopolis.fr/drake?textYes=Use%20TechnoApi&textNo=Use%20a%20random%20api",
+    "title": "🎤 Custom Drake Meme",
+    "parameters": [
+      "textYes",
+      "textNo",
+      "title"
+    ],
+    "method": "GET"
+  },
+  "5": {
+    "link": "api.protechnopolis.fr/hasmeme",
+    "description": "Creates a meme with custom text.",
+    "example": "https://api.protechnopolis.fr/hasmeme?customText=ptarmigan",
+    "title": "🤔 Has Meme",
+    "parameters": [
+      "customText"
+    ],
+    "method": "GET"
+  },
+  "6": {
+    "link": "api.protechnopolis.fr/meme",
+    "description": "Generates a random meme.",
+    "example": "https://api.protechnopolis.fr/meme",
+    "title": "🎉 Random Meme",
+    "parameters": [],
+    "method": "GET"
+  },
+  "7": {
+    "link": "api.protechnopolis.fr/nitro",
+    "description": "Creates a fake Nitro gift.",
+    "example": "https://api.protechnopolis.fr/nitro?senderId=1113345324392665109&responderId=619838036846575617&senderMessage=Gift&responderMessage=Thanks%20a%20lot%20!",
+    "title": "🎁 Fake Nitro Gift",
+    "parameters": [
+      "senderId",
+      "responderId",
+      "senderMessage",
+      "responderMessage"
+    ],
+    "method": "GET"
+  },
+  "8": {
+    "link": "api.protechnopolis.fr/paypal",
+    "description": "Creates a fake PayPal transfer.",
+    "example": "https://api.protechnopolis.fr/paypal?user=Elon%20Musk&amount=1000",
+    "title": "💸 Fake PayPal Transfer",
+    "parameters": [
+      "user",
+      "amount"
+    ],
+    "method": "GET"
+  },
+  "9": {
+    "link": "api.protechnopolis.fr/tiktok",
+    "description": "Creates a fake TikTok account ban.",
+    "example": "https://api.protechnopolis.fr/tiktok?username=ammotheboss&followers=2000&following=52&likes=4652",
+    "title": "🚫 Fake TikTok Account Ban",
+    "parameters": [
+      "username",
+      "followers",
+      "following",
+      "likes"
+    ],
+    "method": "GET"
+  },
+  "10": {
+    "link": "api.protechnopolis.fr/welcome-card",
+    "description": "Generates a custom welcome card for a user.",
+    "example": "https://api.protechnopolis.fr/welcome-card?avatar=619838036846575617&text=welcome%20to%20the%20server&title=cobra&background=https%3A%2F%2Fimg.freepik.com%2Fvector-premium%2Fresumen-asthetic-hd-wallpaper-fondo-banner-diseno-multiproposito_1340-16682.jpg",
+    "title": "👋 Custom Welcome Card",
+    "parameters": [
+      "avatar",
+      "title",
+      "text",
+      "background"
+    ],
+    "method": "GET"
+  },
+  "11": {
+    "link": "api.protechnopolis.fr/couple",
+    "description": "Creates a custom couple image.",
+    "example": "https://api.protechnopolis.fr/couple?user1=1113345324392665109&user2=619838036846575617",
+    "title": "💑 Couple: Custom Image",
+    "parameters": [
+      "user1",
+      "user2"
+    ],
+    "method": "GET"
+  },
+  "12": {
+    "link": "api.protechnopolis.fr/wanted",
+    "description": "Creates a custom Wanted image.",
+    "example": "https://api.protechnopolis.fr/wanted?user=619838036846575617",
+    "title": "🔍 Custom Wanted Image",
+    "parameters": [
+      "user"
+    ],
+    "method": "GET"
+  },
+  "13": {
+    "link": "api.protechnopolis.fr/nothingmeme",
+    "description": "Creates a custom meme with the text 'nothing'.",
+    "example": "https://api.protechnopolis.fr/nothingmeme?text=here+are+the+positive+points+of+technoapi",
+    "title": "😆 Custom 'Nothing' Meme",
+    "parameters": [
+      "text"
+    ],
+    "method": "GET"
+  },
+  "14": {
+    "link": "api.protechnopolis.fr/blacklist",
+    "description": "Checks if a user is on the blacklist.",
+    "example": "https://api.protechnopolis.fr/blacklist?id=10019282838387373",
+    "title": "🚫 Blacklist lookup",
+    "parameters": [
+      "id"
+    ],
+    "method": "GET"
+  },
+  "15": {
+    "link": "api.protechnopolis.fr/chatgpt",
+    "description": "Interacts with ChatGPT to generate a response.",
+    "example": "https://api.protechnopolis.fr/chatgpt?text=hello&mood=chill",
+    "title": "🤖 ChatGPT",
+    "parameters": [
+      "text",
+      "mood"
+    ],
+    "method": "POST"
+  },
+  "16": {
+    "link": "api.protechnopolis.fr/imagine",
+    "description": "Generates an image from given text.",
+    "example": "https://api.protechnopolis.fr/imagine?text=a%20logo%20for%20technoapi&link=false",
+    "title": "🖼️ Image Generation",
+    "parameters": [
+      "text",
+      "link"
+    ],
+    "method": "GET"
+  },
+  "17": {
+    "link": "api.protechnopolis.fr/memecreator",
+    "description": "Creates a custom meme from text and a type.",
+    "example": "https://api.protechnopolis.fr/memecreator?text=when+you+see+that+technoapi+is+so+good&type=health",
+    "title": "😂 Meme Creator",
+    "parameters": [
+      "text",
+      "type"
+    ],
+    "method": "GET"
+  },
+  "18": {
+    "link": "api.protechnopolis.fr/ping",
+    "description": "Creates a latency (ping) image.",
+    "example": "https://api.protechnopolis.fr/ping?ping=119",
+    "title": "📡 Ping Latency Image",
+    "parameters": [
+      "ping"
+    ],
+    "method": "GET"
+  },
+  "19": {
+    "link": "api.protechnopolis.fr/roblox",
+    "description": "Creates a fake Roblox gift.",
+    "example": "https://api.protechnopolis.fr/roblox?username=Robloxian&avatar=https%3A%2F%2Fi.pinimg.com%2F474x%2Fcf%2Ff4%2Fde%2Fcff4de254689176b235d3043718a6f14.jpg&date=Mar%207,%202024&time=18%3A32&amount=100",
+    "title": "🛍 Fake Roblox Gifts",
+    "parameters": [
+      "username",
+      "avatar",
+      "date",
+      "time",
+      "amount"
+    ],
+    "method": "GET"
+  },
+  "20": {
+    "link": "api.protechnopolis.fr/screenshot",
+    "description": "Takes a screenshot of a website.",
+    "example": "https://api.protechnopolis.fr/screenshot?url=https%3A%2F%2Fwww.google.com",
+    "title": "📷 Website Screenshot",
+    "parameters": [
+      "url"
+    ],
+    "method": "GET"
+  },
+  "21": {
+    "link": "api.protechnopolis.fr/emojify",
+    "description": "Transforms text into emojis.",
+    "example": "https://api.protechnopolis.fr/emojify?text=example",
+    "title": "🎶 Emojify",
+    "parameters": [
+      "text"
+    ],
+    "method": "GET"
+  },
+  "22": {
+    "link": "api.protechnopolis.fr/create-paste",
+    "description": "Creates a Paste.ee link with a title and custom content.",
+    "example": "https://api.protechnopolis.fr/create-paste?title=this+is+a+title&content=hi!",
+    "title": "📋 Create a Paste.ee Link",
+    "parameters": [
+      "title",
+      "content"
+    ],
+    "method": "POST"
+  },
+  "23": {
+    "link": "api.protechnopolis.fr/fortnite-shop",
+    "description": "Displays the Fortnite shop with custom information.",
+    "example": "https://api.protechnopolis.fr/fortnite-shop?lang=en&image=false",
+    "title": "🇫 Fortnite Shop",
+    "parameters": [
+      "image",
+      "lang"
+    ],
+    "method": "GET"
+  },
+  "24": {
+    "link": "api.protechnopolis.fr/free-epic-games",
+    "description": "Displays the current free Epic Games.",
+    "example": "https://api.protechnopolis.fr/free-epic-games",
+    "title": "🆓 Free Epic Games",
+    "parameters": [],
+    "method": "GET"
+  },
+  "25": {
+    "link": "api.protechnopolis.fr/mc-achievement",
+    "description": "Generates a custom Achievement for Minecraft.",
+    "example": "https://api.protechnopolis.fr/mc-achievement?text=use%20technoapi&icon=diamondSword",
+    "title": "⛏ Minecraft Achievements",
+    "parameters": [
+      "text",
+      "icon"
+    ],
+    "method": "GET"
+  },
+  "26": {
+    "link": "api.protechnopolis.fr/nasa-apod",
+    "description": "Displays NASA's Astronomy Picture of the Day.",
+    "example": "https://api.protechnopolis.fr/nasa-apod",
+    "title": "🌌 NASA Astronomy Picture Of the Day",
+    "parameters": [],
+    "method": "GET"
+  },
+  "27": {
+    "link": "api.protechnopolis.fr/repo-info",
+    "description": "Shows information about a GitHub repository.",
+    "example": "https://api.protechnopolis.fr/repo-info?repo=https://github.com/protechnopolis/welcome-bot-with-welcome-card",
+    "title": "🐈 GitHub Repository Info",
+    "parameters": [
+      "repo"
+    ],
+    "method": "GET"
+  },
+  "28": {
+    "link": "api.protechnopolis.fr/uuid",
+    "description": "Generates a unique UUID.",
+    "example": "https://api.protechnopolis.fr/uuid",
+    "title": "🆔 UUID Generator",
+    "parameters": [],
+    "method": "GET"
+  },
+  "29": {
+    "link": "api.protechnopolis.fr/weather",
+    "description": "Displays weather information for a given city.",
+    "example": "https://api.protechnopolis.fr/weather?city=Paris&degreeType=C",
+    "title": "🌦️ Weather Information",
+    "parameters": [
+      "city",
+      "degreeType"
+    ],
+    "method": "GET"
+  },
+  "30": {
+    "link": "api.protechnopolis.fr/ipinfo",
+    "description": "Displays information about an IP address.",
+    "example": "https://api.protechnopolis.fr/ipinfo?ip=1.1.1.1",
+    "title": "📍 IP Information",
+    "parameters": [
+      "ip"
+    ],
+    "method": "GET"
+  },
+  "31": {
+    "link": "api.protechnopolis.fr/joke",
+    "description": "Generates a joke based on a given type.",
+    "example": "https://api.protechnopolis.fr/joke?type=dev",
+    "title": "🎞️ Joke Generator",
+    "parameters": [
+      "type"
+    ],
+    "method": "GET"
+  },
+  "32": {
+    "link": "api.protechnopolis.fr/qrcode",
+    "description": "Generates a QR code for given content.",
+    "example": "https://api.protechnopolis.fr/qrcode?content=https://technodevelopments.eu",
+    "title": "🖇️ QR Code Generator",
+    "parameters": [
+      "content"
+    ],
+    "method": "GET"
+  },
+  "33": {
+    "link": "api.protechnopolis.fr/hash",
+    "description": "Transforms text into a hash.",
+    "example": "https://api.protechnopolis.fr/hash?text=technoapi+is+stylish",
+    "title": "🔐 Text Hasher",
+    "parameters": [
+      "text"
+    ],
+    "method": "GET"
+  },
+  "34": {
+    "link": "api.protechnopolis.fr/ascii",
+    "description": "Converts text to ASCII.",
+    "example": "https://api.protechnopolis.fr/ascii?text=hello",
+    "title": "🎨 ASCII Converter",
+    "parameters": [
+      "text"
+    ],
+    "method": "GET"
+  },
+  "35": {
+    "link": "api.protechnopolis.fr/reverse-text",
+    "description": "Reverses a given text.",
+    "example": "https://api.protechnopolis.fr/reverse-text?text=hello%20how%20are%20you%20?",
+    "title": "🔁 Reverse Text",
+    "parameters": [
+      "text"
+    ],
+    "method": "GET"
+  }
+}

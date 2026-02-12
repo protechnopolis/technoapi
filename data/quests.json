@@ -1,0 +1,112 @@
+[
+  {
+    "title": "Strinova Eika Quest",
+    "banner": "https://cdn.discordapp.com/quests/1329498874326548541/hero.jpg",
+    "reward": {
+      "type": "image",
+      "url": "https://cdn.discordapp.com/quests/1329498874326548541/reward.jpg"
+    },
+    "description": "Play Strinova for 15 minutes with your Discord client open and win an Eika Free Agent.",
+    "date_human": "undefined/NaN",
+    "date_timestamp": null
+  },
+  {
+    "title": "Strinova  Fuchsia Quest",
+    "banner": "https://cdn.discordapp.com/quests/1328424484792701019/hero.jpg",
+    "reward": {
+      "type": "video",
+      "url": "https://cdn.discordapp.com/quests/1328424484792701019/reward2.mp4"
+    },
+    "description": "Watch the Strinova Trailer to win a Fuchsia Agent Avatar Decoration!",
+    "date_human": "24/1",
+    "date_timestamp": 1737673200
+  },
+  {
+    "title": "Strinova Fuchsia Play Quest",
+    "banner": "https://cdn.discordapp.com/quests/1328519498398957598/hero.jpg",
+    "reward": {
+      "type": "image",
+      "url": "https://cdn.discordapp.com/quests/1328519498398957598/reward.jpg"
+    },
+    "description": "Play Strinova for 15 minutes with your Discord client open and win a Fuchsia Free Agent.",
+    "date_human": "24/1",
+    "date_timestamp": 1737673200
+  },
+  {
+    "title": "DELTA FORCE STARFALL Quest",
+    "banner": "https://cdn.discordapp.com/quests/1328769568788709438/hero.png",
+    "reward": {
+      "type": "image",
+      "url": "https://cdn.discordapp.com/quests/1328769568788709438/reward.jpg"
+    },
+    "description": "Play DELTA FORCE for 15 minutes with your Discord client open and win a SCAR-H Skin & Premium Armament Pack.",
+    "date_human": "24/1",
+    "date_timestamp": 1737673200
+  },
+  {
+    "title": "Once Human Crazy Quest",
+    "banner": "https://cdn.discordapp.com/quests/1328886572103503953/hero.jpg",
+    "reward": {
+      "type": "image",
+      "url": "https://cdn.discordapp.com/quests/1328886572103503953/reward.jpg"
+    },
+    "description": "Play Once Human for 15 minutes with your Discord client open and win Gun Skin: Tiger Roar.",
+    "date_human": "24/1",
+    "date_timestamp": 1737673200
+  },
+  {
+    "title": "Marvel Rivals Quest",
+    "banner": "",
+    "reward": {
+      "type": "video",
+      "url": "https://cdn.discordapp.com/quests/1326694575057670186/marvel_rivals_2025_01.mp4"
+    },
+    "description": "Play Marvel Rivals for 15 minutes to unlock a Jeff the Land Shark Avatar Decoration for 2 months.",
+    "date_human": "17/1",
+    "date_timestamp": 1737068400
+  },
+  {
+    "title": "V5.3  Quest",
+    "banner": "https://cdn.discordapp.com/quests/1324541122890170488/hero.png",
+    "reward": {
+      "type": "image",
+      "url": "https://cdn.discordapp.com/quests/1324541122890170488/reward.png"
+    },
+    "description": "Stream Genshin Impact to a friend for 15 minutes and win a V5.3 Quest Bundle.",
+    "date_human": "16/1",
+    "date_timestamp": 1736982000
+  },
+  {
+    "title": "GO GET EM WINGS Quest",
+    "banner": "https://cdn.discordapp.com/quests/1319049790876684348/hero.png",
+    "reward": {
+      "type": "video",
+      "url": "https://cdn.discordapp.com/quests/1319049790876684348/reward_tile.mp4"
+    },
+    "description": "Play VALORANT for 15 minutes to unlock a WINGMAN'S GOT IT Avatar Decoration for 2 months.",
+    "date_human": "14/1",
+    "date_timestamp": 1736809200
+  },
+  {
+    "title": "V2.0 WUWA Quest",
+    "banner": "https://cdn.discordapp.com/quests/1324419049274347561/hero.jpg",
+    "reward": {
+      "type": "image",
+      "url": "https://cdn.discordapp.com/quests/1324419049274347561/reward.jpg"
+    },
+    "description": "Play Wuthering Waves for 15 minutes and win a V2.0 WUWA Quest Pack.",
+    "date_human": "13/1",
+    "date_timestamp": 1736722800
+  },
+  {
+    "title": "Off The Grid Quest",
+    "banner": "https://cdn.discordapp.com/quests/1319360437359214643/offthegrid-hero-image.png",
+    "reward": {
+      "type": "image",
+      "url": "https://cdn.discordapp.com/quests/1319360437359214643/offthegrid-reward-title.png"
+    },
+    "description": "Play Off The Grid for 15 minutes and win an Impact Junkie Set.",
+    "date_human": "13/1",
+    "date_timestamp": 1736722800
+  }
+]
